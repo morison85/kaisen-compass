@@ -99,6 +99,7 @@
 - [IPv6(IPoE)とは?「夜だけ遅い」光回線が速くなる理由と切り替え手順](https://kaisen-compass.com/articles/ipv6-ipoe): PPPoEは網終端装置を通るため夜間に混雑し、IPv6 IPoE(v6プラス等)は通らないため速い。申込→対応ルーター→自動設定の3手順、MAP-E/DS-Liteのポート制限、IPoE標準の回線(GMOとくとくBB光等)。
 
 ### 格安SIM
+- [機種変更の下取りと買取はどっちが得?下取り額と分かれ目の計算](https://kaisen-compass.com/articles/shitadori-kaitori-docchi): 機種変更で古いスマホを下取りに出すか買取に売るか。ドコモ・ahamo・auの公式の下取り額、ポイントを現金に直す3つの質問、返却プログラムの「返す/売る」の分かれ目の式
 - [使わなくなったスマホ回線は解約?残す?番号の価値で決める判定](https://kaisen-compass.com/articles/tsukawanai-kaisen-kaiyaku): 使わなくなった回線を解約するか番号だけ残すかを7項目で判定。受け皿の年額・3年総額、解約前の番号の付け替え手順
 - [サブ回線の格安SIMは年いくらで持てる?副回線サービス終了後の通信障害対策と2台持ちの選び方](https://kaisen-compass.com/articles/sub-kaisen-2daimochi): 通信障害に備えるサブ回線の選び方。副回線サービス終了とJAPANローミングの範囲、メイン回線別の組み合わせ表、povo2.0・NUROモバイル・DTI SIM・日本通信SIM・楽天モバイルの年間維持費
 - [中学生の子どものスマホは格安SIMで月いくら?親名義の契約とフィルタリング代込みの3年総額](https://kaisen-compass.com/articles/kodomo-sumaho-kakuyasu-sim): 中学生の子どもの格安SIM。親名義+利用者登録と本人名義の違い、フィルタリングの義務と月額、フィルタリング込みの月額と3年総額、データ量の目安

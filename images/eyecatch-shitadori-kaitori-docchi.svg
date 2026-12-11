@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="機種変更の下取りと買取はどっちが得か。ポイントを現金に直して比べる" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b2c5f"/>
+      <stop offset=".55" stop-color="#114699"/>
+      <stop offset="1" stop-color="#1558d6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1150" cy="30" r="180" fill="#ffffff" opacity=".05"/>
+  <circle cx="1080" cy="600" r="140" fill="#ffffff" opacity=".05"/>
+
+  <!-- 右下:古いスマホと、ポイント(P)と現金(円)の天秤 -->
+  <g transform="translate(870, 330) scale(0.9)">
+    <rect x="0" y="20" width="140" height="240" rx="22" fill="#ffffff"/>
+    <rect x="13" y="46" width="114" height="180" rx="8" fill="#dbe7ff"/>
+    <path d="M30 70 l40 50 l-20 20 l45 60" fill="none" stroke="#1558d6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/>
+    <rect x="168" y="10" width="6" height="230" rx="3" fill="#ffd76a"/>
+    <rect x="150" y="60" width="180" height="8" rx="4" fill="#ffd76a"/>
+    <circle cx="170" cy="130" r="44" fill="#ffd76a"/>
+    <text x="170" y="148" text-anchor="middle" font-size="50" font-weight="800" fill="#0b2c5f">P</text>
+    <circle cx="300" cy="130" r="44" fill="#ffffff"/>
+    <text x="300" y="148" text-anchor="middle" font-size="46" font-weight="800" fill="#0b2c5f">円</text>
+  </g>
+
+  <rect x="70" y="80" width="350" height="56" rx="28" fill="#ffd76a"/>
+  <text x="245" y="119" text-anchor="middle" font-size="29" font-weight="800" fill="#0b2c5f">ポイントを現金に直す</text>
+
+  <text x="70" y="248" font-size="80" font-weight="800" fill="#ffffff">下取りと買取</text>
+  <text x="70" y="346" font-size="80" font-weight="800" fill="#ffd76a">どっちが得?</text>
+  <text x="70" y="426" font-size="34" font-weight="700" fill="#dbe7ff">各社の下取り額と分かれ目の計算</text>
+  <text x="70" y="476" font-size="34" font-weight="700" fill="#dbe7ff">返却プログラムは返すか売るか</text>
+  <text x="70" y="572" font-size="26" font-weight="700" fill="#9fc1f5">回線コンパス</text>
+</svg>
